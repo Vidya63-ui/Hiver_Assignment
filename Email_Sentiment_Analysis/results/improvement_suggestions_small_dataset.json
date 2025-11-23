@@ -1,0 +1,45 @@
+{
+  "generated_at": "2025-11-22T23:19:48.258850",
+  "dataset": "small_dataset",
+  "total_errors": 2,
+  "suggestions": [
+    {
+      "issue": "Neutral sentiment misclassification",
+      "suggestion": "Clarify neutral sentiment criteria: factual requests, questions without emotional tone, or mixed emotions should be neutral. Add examples of neutral cases to the prompt."
+    },
+    {
+      "issue": "Low confidence on incorrect predictions",
+      "suggestion": "The model is uncertain about these cases. Consider adding more context-specific examples or refining the confidence scoring criteria."
+    }
+  ],
+  "error_details": [
+    {
+      "email_id": 6,
+      "customer_id": "CUST_B",
+      "subject": "Billing query",
+      "body": "We were charged incorrectly this month. Need a corrected invoice.",
+      "tag": "billing",
+      "predicted_sentiment": "neutral",
+      "correct_sentiment": "negative",
+      "is_correct": false,
+      "confidence": 0.0,
+      "reasoning": "JSON parsing error: Expecting ',' delimiter: line 4 column 213 (char 266)",
+      "notes": "some error is there need to be resolvedfor parsing",
+      "evaluated_at": "2025-11-22T23:16:35.167015"
+    },
+    {
+      "email_id": 12,
+      "customer_id": "CUST_D",
+      "subject": "Feature request: Dark mode",
+      "body": "Dark mode would help during late-night support hours. Please consider this.",
+      "tag": "feature_request",
+      "predicted_sentiment": "positive",
+      "correct_sentiment": "neutral",
+      "is_correct": false,
+      "confidence": 0.9,
+      "reasoning": "The email expresses a polite and considerate tone, with the user requesting a feature that benefits them directly, indicating appreciation for the support team's late-night hours.",
+      "notes": "",
+      "evaluated_at": "2025-11-22T23:19:48.248196"
+    }
+  ]
+}

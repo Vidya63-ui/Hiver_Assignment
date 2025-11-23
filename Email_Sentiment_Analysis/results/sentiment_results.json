@@ -1,0 +1,92 @@
+[
+  {
+    "email_id": 1,
+    "subject": "Great support!",
+    "body": "Thank you for resolving my issue quickly.",
+    "predicted_sentiment": "positive",
+    "confidence": 1.0,
+    "reasoning": "The email contains words like 'Great support' and 'Thank you', which convey a strong sense of gratitude and appreciation.",
+    "timestamp": "2025-11-22T21:05:00.090760"
+  },
+  {
+    "email_id": 2,
+    "subject": "Still not working",
+    "body": "My problem persists despite trying your solution.",
+    "predicted_sentiment": "neutral",
+    "confidence": 0.0,
+    "reasoning": "JSON parsing error: Expecting ',' delimiter: line 4 column 84 (char 137)",
+    "timestamp": "2025-11-22T21:05:08.639785"
+  },
+  {
+    "email_id": 3,
+    "subject": "Love the new feature",
+    "body": "The update really improved my workflow.",
+    "predicted_sentiment": "positive",
+    "confidence": 0.9,
+    "reasoning": "The email contains phrases like 'Love the new feature' and 'really improved my workflow', which convey strong gratitude and satisfaction, indicating a positive sentiment.",
+    "timestamp": "2025-11-22T21:05:18.899622"
+  },
+  {
+    "email_id": 4,
+    "subject": "Complaint about delay",
+    "body": "The response time is too long and frustrating.",
+    "predicted_sentiment": "negative",
+    "confidence": 0.9,
+    "reasoning": "The text contains complaints and frustration about a delay, indicating a negative sentiment.",
+    "timestamp": "2025-11-22T21:05:27.845510"
+  },
+  {
+    "email_id": 5,
+    "subject": "Bug in report",
+    "body": "The monthly report shows wrong numbers.",
+    "predicted_sentiment": "negative",
+    "confidence": 0.8,
+    "reasoning": "The email contains a complaint about an error in the monthly report, indicating frustration and criticism.",
+    "timestamp": "2025-11-22T21:05:36.419903"
+  },
+  {
+    "email_id": 6,
+    "subject": "Request for feature",
+    "body": "Can you add dark mode to the app?",
+    "predicted_sentiment": "positive",
+    "confidence": 0.9,
+    "reasoning": "The user is requesting a feature, which implies a positive tone and expectation of satisfaction.",
+    "timestamp": "2025-11-22T21:05:47.448584"
+  },
+  {
+    "email_id": 7,
+    "subject": "Problem with login",
+    "body": "I cannot access my account since yesterday.",
+    "predicted_sentiment": "negative",
+    "confidence": 0.8,
+    "reasoning": "The email expresses a problem and a complaint about not being able to access their account, indicating a negative sentiment.",
+    "timestamp": "2025-11-22T21:05:58.125536"
+  },
+  {
+    "email_id": 8,
+    "subject": "App crashes",
+    "body": "The app crashes when I click submit.",
+    "predicted_sentiment": "negative",
+    "confidence": 0.9,
+    "reasoning": "The email contains a complaint about the app crashing, indicating a negative sentiment.",
+    "timestamp": "2025-11-22T21:06:07.259143"
+  },
+  {
+    "email_id": 9,
+    "subject": "Positive feedback",
+    "body": "Your team handled my case very professionally.",
+    "predicted_sentiment": "positive",
+    "confidence": 0.9,
+    "reasoning": "The email expresses gratitude and praise towards the team for handling their case professionally, indicating a positive emotional tone.",
+    "timestamp": "2025-11-22T21:06:16.633655"
+  },
+  {
+    "email_id": 10,
+    "subject": "Confusing instructions",
+    "body": "The setup instructions are unclear and misleading.",
+    "predicted_sentiment": "negative",
+    "confidence": 0.9,
+    "reasoning": "The email contains words like 'confusing', 'misleading' which convey a negative emotion, indicating frustration and dissatisfaction with the setup instructions.",
+    "timestamp": "2025-11-22T21:06:27.318216"
+  }
+]

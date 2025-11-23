@@ -1,0 +1,46 @@
+{
+  "query_1": {
+    "query": "How do I configure automations in Hiver?",
+    "retrieved_articles": [
+      {
+        "title": "02_automation_troubleshooting",
+        "filename": "02_automation_troubleshooting.md",
+        "similarity_score": 0.7534053325653076
+      },
+      {
+        "title": "01_automation_setup",
+        "filename": "01_automation_setup.md",
+        "similarity_score": 0.726380467414856
+      },
+      {
+        "title": "05_email_assignment",
+        "filename": "05_email_assignment.md",
+        "similarity_score": 0.5798109769821167
+      }
+    ],
+    "answer": "Based on the article '02_automation_troubleshooting':\n\n# Automation Troubleshooting Guide\n\nIf your automations in Hiver are not working as expected, follow these troubleshooting steps:\n\n## Common Issues\n\n### Automation Not Triggering\n1. **Check Activation Status**: Ensure the automation is activated (not in draft mode)\n2. **Verify Triggers**: Confirm that the trigger conditions are actually being met\n3. **Review Logs**: Go to Settings > Automations > Logs to see execution history\n4. **Check Permissions**: Ensure the automation has necessary permissions to perform actions\n\n### Duplicate Actions\nIf automations are creating duplicate tasks or assignments:\n- Check for overlapping automation rules\n- Review automation priority settings\n- Ensure conditions are specific enough to prevent multiple matches\n\n### Delayed Execution\nIf automations are running slowly:\n- Check system load and performance\n- Review automation complexity (too many conditions can slow execution)\n- Contact support if delays exceed 2-3 minutes\n\n### Automation Errors\nIf you see error messages:\n- Review the error details in automation logs\n- Check if all required fields are properly configured\n- Verify that target users/teams exist and are active\n- Ensure custom fields referenced in automations are properly set up\n\n## Testing Automations\n1. Use the built-in test feature before activating\n2. Create test emails that match your trigger conditions\n3. Monitor the first few executions after activation\n4. Review logs regularly to catch issues early\n\n\n\n---\nAdditional relevant information may be found in: 01_automation_setup, 05_email_assignment",
+    "confidence_score": 0.7333434104919433
+  },
+  "query_2": {
+    "query": "Why is CSAT not appearing?",
+    "retrieved_articles": [
+      {
+        "title": "04_csat_not_appearing",
+        "filename": "04_csat_not_appearing.md",
+        "similarity_score": 0.5896938443183899
+      },
+      {
+        "title": "03_csat_setup",
+        "filename": "03_csat_setup.md",
+        "similarity_score": 0.49724453687667847
+      },
+      {
+        "title": "07_analytics_dashboard",
+        "filename": "07_analytics_dashboard.md",
+        "similarity_score": 0.2699604332447052
+      }
+    ],
+    "answer": "Based on the article '04_csat_not_appearing':\n\n# Why CSAT Scores Are Not Appearing\n\nIf CSAT scores are not showing up in your dashboard or reports, check the following:\n\n## Common Causes\n\n### 1. CSAT Not Enabled\n- Go to Settings > Analytics > CSAT\n- Verify that CSAT surveys are enabled for your workspace\n- Check if CSAT is enabled for the specific shared mailbox\n\n### 2. No Surveys Sent\n- CSAT scores only appear after customers complete surveys\n- Check if surveys are being sent:\n  - Review email delivery logs\n  - Verify trigger conditions are met (e.g., emails marked as resolved)\n  - Check spam folders for survey emails\n\n### 3. Surveys Not Completed\n- Customers may not be responding to surveys\n- Check survey response rate in Analytics > CSAT > Response Rate\n- Consider adjusting survey timing or frequency\n\n### 4. Dashboard Filter Issues\n- Check date range filters in the CSAT dashboard\n- Verify you're viewing the correct workspace or team\n- Ensure you have proper permissions to view CSAT data\n\n### 5. Data Sync Delays\n- CSAT scores may take a few minutes to appear after survey completion\n- Refresh the dashboard or wait 5-10 minutes\n- Check if there are any system maintenance windows\n\n### 6. Configuration Issues\n- Verify survey trigger settings are correct\n- Check if email statuses are being set properly (resolved, etc.)\n- Ensure customer email addresses are valid\n\n## Troubleshooting Steps\n1. Check CSAT settings: Settings > Analytics > CSAT\n2. Review automation logs for survey sending\n3. Verify email resolution status\n4. Check dashboard filters and date ranges\n5. Contact support if issues persist after checking above\n\n## Quick Fixes\n- Refresh the dashboard\n- Clear browser cache\n- Check for browser console errors\n- Verify you're logged in with appropriate permissions\n\n\n\n---\nAdditional relevant information may be found in: 03_csat_setup, 07_analytics_dashboard",
+    "confidence_score": 0.5484755724668502
+  }
+}
